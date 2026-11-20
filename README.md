@@ -82,10 +82,7 @@ Learning:
 
 # What I Do
 
-I enjoy building products from the ground up—from designing circuits and PCBs to writing firmware, developing software, and creating intuitive user interfaces.
-
-My interests primarily revolve around:
-
+I enjoy building products from the ground up—from designing circuits and PCBs to writing firmware, developing software, and creating intuitive user interfaces, that help people.
 
 ---
 
