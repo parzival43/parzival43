@@ -21,7 +21,7 @@
 
 ---
 
-# 👨🏻‍💻 About Me
+# About Me
 
 <table>
 <tr>
@@ -425,7 +425,7 @@ Vice President of The QU4D COACH, a community dedicated to helping people learn 
 
 ---
 
-# qLet's Connect
+# Let's Connect
 
 I'm always open to collaborating on exciting ideas and engineering projects on robotics, embedded systems, PCB design, drones, and AI.
 
