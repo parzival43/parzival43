@@ -1,6 +1,6 @@
 <div align="center">
 
-# 👋 Hi, I'm Senthil Arasu
+# Hi, I'm Senthil Arasu
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=650&lines=Engineer+at+heart.;Curious+by+nature.;Building+things+that+matter." alt="Typing introduction" />
 </p>
@@ -89,7 +89,7 @@ My interests primarily revolve around:
 
 ---
 
-# ⚙️ Tech Stack
+# Tech Stack
 
 ## Programming Languages
 
@@ -132,7 +132,7 @@ My interests primarily revolve around:
 
 ---
 
-# 🛠️ Featured Projects
+# Featured Projects
 
 ---
 
@@ -373,7 +373,7 @@ Ongoing Research
 
 ---
 
-# 🏆 Experience & Leadership
+# Experience & Leadership
 
 ### Co-Founder - Knight Labs **(May 2025 - Present)**
 
@@ -390,7 +390,7 @@ Vice President of The QU4D COACH, a community dedicated to helping people learn 
 ---
 
 
-# 📸 Gallery
+# Gallery
 
 <table>
 
@@ -425,7 +425,7 @@ Vice President of The QU4D COACH, a community dedicated to helping people learn 
 
 ---
 
-# 🤝 Let's Connect
+# qLet's Connect
 
 I'm always open to collaborating on exciting ideas and engineering projects on robotics, embedded systems, PCB design, drones, and AI.
 
