@@ -442,4 +442,6 @@ I'm always open to collaborating on exciting ideas and engineering projects on r
 
 If you like my work, follow my journey!
 
+![](https://komarev.com/ghpvc/?username=parzival43&color=blue)
+
 </div>
