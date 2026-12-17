@@ -50,7 +50,7 @@ Education:
 Current Roles:
   • Co-Founder - Knight Labs
   • Vice President — The QU4D COACH
-  • Techinical Director - Entwinity
+  • Technical Director - Entwinity
 
 Interests:
   • Robotics
